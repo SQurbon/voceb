@@ -1,0 +1,30 @@
+{
+  "name": "sozla-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "migrate": "tsx src/scripts/migrate.ts",
+    "seed": "tsx src/scripts/seed.ts",
+    "start": "node dist/server.js",
+    "seed:beginner-unit-2": "tsx src/scripts/seed-beginner-unit-2.ts",
+    "seed:elementary-unit-3": "tsx src/scripts/seed-elementary-unit-3.ts",
+    "seed:elementary-unit-4": "tsx src/scripts/seed-elementary-unit-4.ts",
+    "seed:elementary-unit-5": "tsx src/scripts/seed-elementary-unit-5.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
